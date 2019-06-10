@@ -1,4 +1,4 @@
 * [[Home]]
-* Samples by platform
+* Samples by platform :
   * [[Android]]
   * [[Spring-Boot]]
