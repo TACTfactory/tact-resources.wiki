@@ -69,8 +69,6 @@ android {
 
         debug {
             testCoverageEnabled true
-            versionNameSuffix "-debug"
-            applicationIdSuffix '.debug'
         }
     }
 
