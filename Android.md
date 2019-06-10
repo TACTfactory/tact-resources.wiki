@@ -198,11 +198,7 @@ dependencies {
     annotationProcessor lib.lombok
 
     // Debug tools
-    implementation 'hu.supercluster:paperwork:1.2.7'
-//    debugImplementation 'im.dino:dbinspector:3.4.1@aar'
-//    debugImplementation 'com.squareup.leakcanary:leakcanary-android:2.0-alpha-2'
-//    debugImplementation "com.github.brianPlummer:tinydancer:0.1.2"
-//    debugImplementation 'com.github.pedrovgs:lynx:1.1.0'
+
 
     // Third-party Lib of project
     implementation lib.android.glide
